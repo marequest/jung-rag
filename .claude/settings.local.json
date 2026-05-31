@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/opt/homebrew/bin/python3.11 -m venv .venv)",
+      "Bash(.venv/bin/python --version)",
+      "Bash(.venv/bin/python -m pip install --upgrade pip -q)",
+      "Bash(.venv/bin/python ingest.py)",
+      "Bash(.venv/bin/python evaluate.py)",
+      "Bash(.venv/bin/python -c \"from dotenv import load_dotenv; load_dotenv\\(\\); import os; k=os.getenv\\('ANTHROPIC_API_KEY'\\) or ''; print\\('len:', len\\(k\\), '| starts:', k[:7] if k else 'EMPTY'\\)\")",
+      "Bash(.venv/bin/python -c \"import config, os; k=os.getenv\\('ANTHROPIC_API_KEY'\\) or ''; print\\('key len:', len\\(k\\), '| starts:', k[:10]\\)\")",
+      "Bash(.venv/bin/python -c ' *)",
+      "Bash(.venv/bin/python evaluate.py --full)",
+      "Read(//Users/mareq/.claude/**)",
+      "Bash(git -C /Users/mareq/Downloads/jung-rag status)",
+      "Bash(gh auth *)",
+      "Bash(gh repo *)",
+      "Bash(git config *)"
+    ]
+  }
+}

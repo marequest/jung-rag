@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Your corpus -- NEVER commit copyrighted source texts
+data/raw/*
+!data/raw/.gitkeep
+
+# Built index (regenerate with `python ingest.py`)
+index/*
+!index/.gitkeep
+
+# Eval output
+eval_results.json

@@ -1,0 +1,36 @@
+PLACEHOLDER SAMPLE TEXT -- NOT C. G. JUNG.
+
+This file exists only so the pipeline runs end-to-end before you add your own
+documents. The paragraphs below are synthetic, written for this repository, and
+are NOT quotations from Jung or anyone else. Replace this corpus by dropping
+your own PDFs (or .txt files) into data/raw/ and re-running `python ingest.py`.
+
+On the inner figure.
+Many traditions describe a hidden side of the self that a person prefers not to
+look at directly. In this placeholder framing we call it the inner figure: the
+collection of traits, impulses, and memories that get pushed out of everyday
+awareness. The inner figure is not simply bad; it often holds energy and
+potential that the conscious mind has refused. Becoming aware of it is described
+here as the first step toward a more complete personality.
+
+On the mask we wear.
+People present a tidy version of themselves to the outside world. This outward
+mask lets us function socially and meet expectations, but if a person mistakes
+the mask for the whole self, the parts left behind grow louder. The placeholder
+theory says health comes from holding the mask lightly and staying in contact
+with what it leaves out.
+
+On images that recur.
+Across stories, dreams, and art, certain recurring images appear again and
+again: the wise elder, the journey, the threshold, the return. In this synthetic
+account these recurring images act as shared patterns of meaning. They are not
+memorized; they seem to be available to everyone and surface especially in
+dreams, which this placeholder treats as messages that balance the one-sided
+attitudes of waking life.
+
+On becoming whole.
+The placeholder calls the long work of integration "becoming whole": gradually
+bringing the hidden inner figure, the social mask, and the recurring images into
+a working relationship, so that the center of the personality is the whole
+system rather than any single part. This is described as a slow, lifelong
+process rather than a sudden event.

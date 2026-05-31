@@ -1,0 +1,50 @@
+[
+  {
+    "question": "What is the shadow in Jung's psychology?",
+    "expected_keywords": ["shadow", "unconscious", "repressed", "dark", "inferior"]
+  },
+  {
+    "question": "What does Jung mean by the collective unconscious?",
+    "expected_keywords": ["collective unconscious", "archetype", "inherited", "universal", "instinct"]
+  },
+  {
+    "question": "What are archetypes?",
+    "expected_keywords": ["archetype", "primordial", "image", "motif", "instinct"]
+  },
+  {
+    "question": "Explain the anima and the animus.",
+    "expected_keywords": ["anima", "animus", "feminine", "masculine", "contrasexual"]
+  },
+  {
+    "question": "What is the process of individuation?",
+    "expected_keywords": ["individuation", "self", "wholeness", "integration", "becoming"]
+  },
+  {
+    "question": "What is the persona according to Jung?",
+    "expected_keywords": ["persona", "mask", "social", "role", "adaptation"]
+  },
+  {
+    "question": "What is synchronicity?",
+    "expected_keywords": ["synchronicity", "acausal", "coincidence", "meaning", "connecting"]
+  },
+  {
+    "question": "How does Jung describe the Self?",
+    "expected_keywords": ["self", "totality", "centre", "center", "wholeness"]
+  },
+  {
+    "question": "What is a complex in Jungian psychology?",
+    "expected_keywords": ["complex", "emotionally charged", "autonomous", "feeling-toned", "unconscious"]
+  },
+  {
+    "question": "What are the psychological types of introversion and extraversion?",
+    "expected_keywords": ["introversion", "extraversion", "type", "attitude", "orientation"]
+  },
+  {
+    "question": "What role do dreams play in Jung's theory?",
+    "expected_keywords": ["dream", "compensation", "symbol", "unconscious", "meaning"]
+  },
+  {
+    "question": "What is active imagination?",
+    "expected_keywords": ["active imagination", "fantasy", "conscious", "dialogue", "image"]
+  }
+]

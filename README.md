@@ -1,13 +1,12 @@
 # Jungian RAG — Retrieval-Augmented Q&A over the works of C. G. Jung
 
-A retrieval-augmented generation (RAG) system, **built from scratch in Python**, that
+A retrieval-augmented generation (RAG) system, **built from scratch in Python**, in this example
 answers questions about the writings of C. G. Jung and **cites the exact passages** it used.
 No RAG framework — chunking, embedding, the vector store, retrieval, reranking, and the
 prompt assembly are all implemented here so the moving parts are visible and explainable.
 
 > **Personal project**, built to deepen my AI-engineering skills (retrieval, embeddings,
-> evaluation). It is not derived from production work. The corpus is **not** included —
-> see [Data & licensing](#data--licensing).
+> evaluation). It is not derived from production work.
 
 ---
 
